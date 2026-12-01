@@ -7,6 +7,9 @@ The dashboard combines Double Bottom, Bull Flag and Ascending Triangle with one
 auditable micro/macro quality score and Qualified / Best Qualified entry tiers.
 It also reports and filters the consecutive completed 1-day candles in each
 stock's current green, amber or red moving-average trend.
+The Sector Rotation tab compares 18 months of custom equal-weight sector and
+sub-sector price baskets, with historical date selection, moving averages,
+relative strength, breadth, and optional related Nifty sector indices.
 Each stock popup links directly to its Screener.in page and, when Zerodha's
 public NSE instrument list has a matching token, its Kite chart.
 
