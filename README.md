@@ -12,7 +12,8 @@ sub-sector price baskets, with historical date selection, moving averages,
 relative strength, breadth, and optional related Nifty sector indices.
 Click a sub-sector row to see its member shares and their historical trend values.
 The actual-point scale shows all 11 related Nifty indices, with sector filters to
-inspect them one at a time. Their point levels use different index bases.
+inspect them one at a time. Each index has 20/50/200-day moving-average lines.
+Their point levels use different index bases.
 Each stock popup links directly to its Screener.in page and, when Zerodha's
 public NSE instrument list has a matching token, its Kite chart.
 
