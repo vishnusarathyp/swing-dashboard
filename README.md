@@ -13,7 +13,9 @@ relative strength, breadth, and optional related Nifty sector indices.
 Click a sub-sector row to see its member shares and their historical trend values.
 The actual-point scale shows all 11 related Nifty indices, with sector filters to
 inspect them one at a time. Each index has 20/50/200-day moving-average lines.
-The relative basket scale also displays these three averages for each sector.
+The relative basket scale also displays the selected averages for each sector.
+Nifty 50 can be shown beside the sectors, and the Moving averages control can
+independently select 20, 50, 100 and 200 days in both chart scales.
 Their point levels use different index bases.
 Each stock popup links directly to its Screener.in page and, when Zerodha's
 public NSE instrument list has a matching token, its Kite chart.
